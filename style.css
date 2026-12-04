@@ -26,7 +26,7 @@ section{max-width:1000px;margin:0 auto;padding:40px 20px}
 .filters{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:22px}
 .filters button{padding:10px 16px;border:2px solid var(--green);background:#fff;color:var(--green);border-radius:20px;font-weight:700;font-family:inherit}
 .filters button.on{background:var(--green);color:#fff}
-.cta{background:var(--green);color:#fff;text-align:center;padding:50px 20px}
+.cta{background:var(--green);color:#fff;text-align:center;padding:28px 20px}
 .cta h2{color:#fff}
 form input,form textarea{width:100%;padding:13px;margin-bottom:12px;border:2px solid var(--line);border-radius:10px;font-size:16px;font-family:inherit}
 footer{background:#eef9f2;color:#14532d;text-align:center;padding:24px 20px;font-size:14px;margin:0}
