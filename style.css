@@ -31,4 +31,3 @@ section{max-width:1000px;margin:0 auto;padding:40px 20px}
 form input,form textarea{width:100%;padding:13px;margin-bottom:12px;border:2px solid var(--line);border-radius:10px;font-size:16px;font-family:inherit}
 footer{background:#cbf5dd;color:#14532d}
 footer a{color:#14532d}
-footer a{text-decoration:underline}
