@@ -32,3 +32,5 @@ form input,form textarea{width:100%;padding:13px;margin-bottom:12px;border:2px s
 footer{background:#eef9f2;color:#14532d;text-align:center;padding:24px 20px;font-size:14px;margin:0}
 footer p{margin:6px 0}
 footer a{color:#14532d;text-decoration:underline}
+.cta h2{margin:0 0 8px;font-size:24px}
+.cta p{margin:0 0 16px}
